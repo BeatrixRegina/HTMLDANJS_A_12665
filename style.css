@@ -39,7 +39,7 @@ p a:hover {
   padding: 0;
   margin: 0;
   display: flex;
-  background: linear-gradient(90deg, #2c3e50, #4a69bd);
+  background: linear-gradient(90deg, #2c3e50, #3498db);
 }
 
 .menu li {
@@ -144,11 +144,11 @@ strong {
   font-weight: bold;
 }
 
-input[type="text"],
+input[type="textForm"],
 input[type="password"],
 input[type="date"],
 input[type="email"],
-input[type="number"],
+input[type="numberForm"],
 input[type="file"],
 textarea,
 select {
@@ -204,7 +204,7 @@ header {
   background: linear-gradient(90deg, #2c3e50, #4a69bd);
   color: white;
   padding: 30px;
-  border-radius: 12px;
+  border-radius: 12px; 
   width: 100%;
   max-width: 1200px;
   text-align: center;
@@ -251,9 +251,9 @@ header {
   background: #ffffff;
   border-radius: 12px;
   padding: 20px;
-  margin: 30px auto;
+  margin: 30px auto; 
   width: 100%;
-  max-width: 800px;
+  max-width: 1200px;/*ini 800*/
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
 }
 
@@ -270,7 +270,7 @@ header {
 }
 
 .schedule-table th {
-  background: #3498db;
+  background: #34c839;
   color: white;
   font-weight: 600;
 }
